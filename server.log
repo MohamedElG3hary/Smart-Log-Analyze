@@ -1,0 +1,10 @@
+2026-12-02 10:01:12 | INFO | auth-service | User 101 logged in
+2026-12-02 10:02:45 | ERROR | payment-service | Timeout connecting to DB
+2026-12-02 10:03:10 | WARNING | auth-service | High memory usage: 82%
+CORRUPTED_LINE_WITHOUT_DELIMITERS
+2026-12-02 10:04:00 | ERROR | payment-service | Invalid card token
+2026-12-02 10:05:19 | INFO | order-service | Order 5502 created
+   
+2026-12-02 10:06:33 | ERROR | inventory-service | Out of stock for SKU-99
+2026-12-02 10:07:01 | INFO | auth-service | User 101 logged in
+2026-12-02 10:08:50 | ERROR | auth-service | Failed login attempt
